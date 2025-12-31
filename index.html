@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Play Button Redirect</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;background:#000;}
+.play-btn{width:100px;height:100px;background:#ff0000;border-radius:50%;display:flex;justify-content:center;align-items:center;cursor:pointer;transition:transform .2s ease;}
+.play-btn:hover{transform:scale(1.1);}
+.play-btn::before{content:"";margin-left:6px;border-style:solid;border-width:18px 0 18px 28px;border-color:transparent transparent transparent #fff;}
+</style>
+</head>
+<body>
+<div class="play-btn" onclick="goLink()"></div>
+<script>
+function goLink(){window.location.href="https://oncl.co/un2brp";}
+</script>
+</body>
+</html>
